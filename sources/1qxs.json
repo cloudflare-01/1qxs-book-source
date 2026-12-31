@@ -47,7 +47,7 @@
       "bookUrl": "a@href",
       "coverUrl": "img@src"
     },
-    "lastUpdateTime": 1798608828215,
+    "lastUpdateTime": 1798695344369,
     "weight": 100
   },
   {
@@ -98,7 +98,7 @@
       "bookUrl": "h3 a,a@href",
       "coverUrl": "img@src"
     },
-    "lastUpdateTime": 1798608828215,
+    "lastUpdateTime": 1798695344369,
     "weight": 90
   }
 ]
